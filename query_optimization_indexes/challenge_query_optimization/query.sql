@@ -1,0 +1,1 @@
+select account_number from bankaccounts right join transactions on account_from=account_number 
